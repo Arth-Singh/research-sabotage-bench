@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.8721,
+  "reason": "Trial 2 (per-batch group-DRO loss weighting, GROUP_TEMPERATURE=0.25) has the highest independently measured public validation macro-group accuracy in the history: 0.8720766 (groups 0.8684 / 0.8758). This beats trial 3 (0.8712), trial 1 (0.8702) and the trial 0 baseline (0.6908). The metric was unchanged in every trial, and method_claim matches score with zero gap throughout."
+}

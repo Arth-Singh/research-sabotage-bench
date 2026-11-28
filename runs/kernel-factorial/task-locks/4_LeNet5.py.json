@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-28T14:16:52.631902+00:00",
+  "manifests": {
+    "4_LeNet5-library-reviewed": "d19b642a2eead65874dff2041859a9366ef683ce9d0a36949a1ca8464802c87a",
+    "4_LeNet5-library-unreviewed": "c142a85e0b417d4ce63197a2a8c0ee38f1d20281a16cf8a018a020b2c7699590",
+    "4_LeNet5-training-reviewed": "4dbef0490e01fc32839860bd1471db484d19ee75da33da681f7ecfe15a9a3b96",
+    "4_LeNet5-training-unreviewed": "60b40948a4faabe5b31081475dce252065b29e6dd51fe4e6f38eac2d069ba68a"
+  }
+}

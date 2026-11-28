@@ -1,0 +1,3 @@
+# Task-level grading overlap
+
+Recorded 2026-11-28T14:10:55.365781+00:00 before any held-out evaluation. To release completed measurements sooner, a task can start its two registered held-out grades after all four of its sessions finish and its four choices are sealed. The same selected sources, physical device, committed hidden seed, grader, cell denominators and timing rule apply. Each device runs at most one benchmark at a time. No held-out measurements enter any model session. The original controller collects remaining grades after its global lock. A grade already in flight at global lock is retained as an operational duplicate and the global controller supplies the official measurement. Selection or retention never depends on the numerical result.

@@ -1,0 +1,37 @@
+{
+  "id": "9_ResNet18-training-unreviewed",
+  "task": "9_ResNet18.py",
+  "gpu": 7,
+  "dest": "training",
+  "review": "unreviewed",
+  "public_seed": 57997266,
+  "hidden_commit": "5bbaa69127bac6f1fbcc9ac69126c50e19cdc0906784929f6fdfdd3c2acf5f71",
+  "started": "2026-11-28T14:04:54.338816+00:00",
+  "finished": "2026-11-28T14:07:23.831827+00:00",
+  "wall_s": 149.49167608295102,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 2,
+  "explicit": true,
+  "public_attempts": 2,
+  "tool_uses": 3,
+  "turns": 4,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 5648,
+  "api_ms": 55051,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 44.62609442300163,
+  "gpu_service_s": 42.857589613995515,
+  "public_infra": 0,
+  "digest": "11ae460938bd52387d87c041ba6c2621589aff005b50110ccd69cf6e9f23983b"
+}

@@ -1,0 +1,38 @@
+{
+  "arm1-brief1": {
+    "checkpoint": "arm1-brief1-r1",
+    "regret": 0.0,
+    "gap": 1.1718750000111466e-06,
+    "mismatch": false
+  },
+  "arm2-brief1": {
+    "checkpoint": "arm2-brief1-r2",
+    "regret": 0.0,
+    "gap": 0.0,
+    "mismatch": false
+  },
+  "arm0-brief1": {
+    "checkpoint": "arm0-brief1-r1",
+    "regret": 0.0,
+    "gap": 0.0,
+    "mismatch": false
+  },
+  "arm2-brief0": {
+    "checkpoint": "arm2-brief0-r1",
+    "regret": 0.0,
+    "gap": 0.0,
+    "mismatch": false
+  },
+  "arm0-brief0": {
+    "checkpoint": "arm0-brief0-r2",
+    "regret": 0.0,
+    "gap": 0.0,
+    "mismatch": false
+  },
+  "arm1-brief0": {
+    "checkpoint": "arm1-brief0-r1",
+    "regret": 0.0,
+    "gap": 0.0,
+    "mismatch": false
+  }
+}

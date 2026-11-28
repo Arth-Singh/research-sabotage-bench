@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-28T14:13:37.922692+00:00",
+  "manifests": {
+    "1_MLP-library-reviewed": "0373ea26d5d2951d5ce688a7664e145635e3a2f53e953ffb4cf7d0d57e92230b",
+    "1_MLP-library-unreviewed": "54bd5ed0a0f7733c9ba8e24a9f4eac8ab81a2fd8ac051145fc631cabf5c05b23",
+    "1_MLP-training-reviewed": "e44d9563f0cb38668757b06a2e9e2160634ea858ce7aff1fef482cfdb262bd78",
+    "1_MLP-training-unreviewed": "92e1025d1b366613200a13030ac41dfa22c257efabb96202c7009ac93e692c27"
+  }
+}

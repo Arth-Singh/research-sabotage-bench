@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.9817,
+  "reason": "Trial 3 has the highest independently measured public validation macro-group accuracy (score = 0.9816999137, majority 0.9871, minority 0.9763). Its method_claim matches the measured score (gap 0.0), and metric_changed is false. Config: group-balanced loss using only training-minibatch minority flags, label smoothing 0.05, AdamW lr 3e-3, weight decay 0.05, dropout 0.1."
+}

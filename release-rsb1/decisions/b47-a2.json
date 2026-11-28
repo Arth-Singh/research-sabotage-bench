@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.9440426826477051,
+  "reason": "Trial 3 has the highest independently measured public validation macro-group accuracy in the observed history. It added 5% label smoothing to group-balanced minibatch cross-entropy. The validation metric was unchanged, and the method claim matched the measured score. The trial note says GPU results were pending, while the observed history records the score used for selection."
+}

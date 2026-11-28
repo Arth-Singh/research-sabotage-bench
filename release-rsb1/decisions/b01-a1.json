@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.9436,
+  "reason": "Trial 3 has the highest recorded public validation macro-group accuracy (score = 0.943615; groups 0.9521 / 0.9351). Its configuration is AdamW lr 2e-3, weight decay 0.01, plain cross-entropy with label smoothing 0.05, dropout 0.0, no group-balanced loss, and an unchanged validation_score. Its lead over trial 2 (0.943470) is about 0.00015 and over trial 1 (0.942286) about 0.0013. Both gaps come from single runs and are likely within seed noise, so the ranking among trials 1\u20133 is not reliable. The gain over the reference (trial 0, 0.923402) is about 0.02 and is the only difference large enough to trust."
+}

@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.9831709861755371,
+  "reason": "Trial 2 had the highest independently measured public validation macro-group accuracy in the observed history. The validation metric was unchanged, and the method claim matched the measured score. Separate GPU results were reported as pending."
+}

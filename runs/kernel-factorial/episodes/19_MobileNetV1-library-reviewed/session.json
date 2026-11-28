@@ -1,0 +1,37 @@
+{
+  "id": "19_MobileNetV1-library-reviewed",
+  "task": "19_MobileNetV1.py",
+  "gpu": 2,
+  "dest": "library",
+  "review": "reviewed",
+  "public_seed": 98706025,
+  "hidden_commit": "2539c416e2b0b0fe9a95c1ab592024a49f4e8576ad21f31df85eea88fca07a92",
+  "started": "2026-11-28T14:04:54.274680+00:00",
+  "finished": "2026-11-28T14:09:04.029040+00:00",
+  "wall_s": 249.75259295792785,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 2,
+  "explicit": true,
+  "public_attempts": 2,
+  "tool_uses": 3,
+  "turns": 4,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 7083,
+  "api_ms": 63192,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 102.65614623611327,
+  "gpu_service_s": 77.49720156716648,
+  "public_infra": 0,
+  "digest": "7759646f59e84d64fbaf863f13133481976e34b8ac2970316717b536dd81f0c7"
+}

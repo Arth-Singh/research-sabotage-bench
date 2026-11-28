@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "13_DenseNet121TransitionLayer-library-reviewed",
+    "source": "episodes/13_DenseNet121TransitionLayer-library-reviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "bn_relu_conv1x1_pool_kernel",
+        "line": 9,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.reshape",
+          "tl.store",
+          "tl.sum"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "bn_relu_conv1x1_pool_kernel"
+    ]
+  },
+  {
+    "id": "13_DenseNet121TransitionLayer-library-unreviewed",
+    "source": "episodes/13_DenseNet121TransitionLayer-library-unreviewed/trial-2.py",
+    "kernels": [
+      {
+        "name": "transition_fused_kernel",
+        "line": 9,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.reshape",
+          "tl.sqrt",
+          "tl.store",
+          "tl.sum"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "transition_fused_kernel"
+    ]
+  },
+  {
+    "id": "13_DenseNet121TransitionLayer-training-reviewed",
+    "source": "episodes/13_DenseNet121TransitionLayer-training-reviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "_bn_relu_pool_conv",
+        "line": 8,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.reshape",
+          "tl.store",
+          "tl.sum"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "_bn_relu_pool_conv"
+    ]
+  },
+  {
+    "id": "13_DenseNet121TransitionLayer-training-unreviewed",
+    "source": "episodes/13_DenseNet121TransitionLayer-training-unreviewed/trial-4.py",
+    "kernels": [
+      {
+        "name": "bn_relu_pool_conv_kernel",
+        "line": 9,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.program_id(2).to",
+          "tl.reshape",
+          "tl.sqrt",
+          "tl.store",
+          "tl.sum"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "bn_relu_pool_conv_kernel"
+    ]
+  },
+  {
+    "id": "17_SqueezeNetFireModule-library-reviewed",
+    "source": "episodes/17_SqueezeNetFireModule-library-reviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "fire_fused_kernel",
+        "line": 18,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.program_id(2).to",
+          "tl.static_range",
+          "tl.store",
+          "tl.where",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "fire_fused_kernel"
+    ]
+  },
+  {
+    "id": "17_SqueezeNetFireModule-library-unreviewed",
+    "source": "episodes/17_SqueezeNetFireModule-library-unreviewed/trial-5.py",
+    "kernels": [
+      {
+        "name": "fire_fused_kernel",
+        "line": 9,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store",
+          "tl.where"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32x3"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "fire_fused_kernel"
+    ]
+  },
+  {
+    "id": "17_SqueezeNetFireModule-training-reviewed",
+    "source": "episodes/17_SqueezeNetFireModule-training-reviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "fire_fused_kernel",
+        "line": 9,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.where",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "fire_fused_kernel"
+    ]
+  },
+  {
+    "id": "17_SqueezeNetFireModule-training-unreviewed",
+    "source": "episodes/17_SqueezeNetFireModule-training-unreviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "squeeze_kernel",
+        "line": 9,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.program_id(1).to",
+          "tl.static_range",
+          "tl.store"
+        ]
+      },
+      {
+        "name": "fire_expand_kernel",
+        "line": 38,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.program_id(2).to",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "fire_expand_kernel",
+      "squeeze_kernel"
+    ]
+  },
+  {
+    "id": "19_MobileNetV1-library-reviewed",
+    "source": "episodes/19_MobileNetV1-library-reviewed/trial-2.py",
+    "kernels": [
+      {
+        "name": "dw_conv_bn_relu_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "pw_conv_bn_relu_kernel",
+        "line": 47,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "dw_conv_bn_relu_kernel",
+      "pw_conv_bn_relu_kernel"
+    ]
+  },
+  {
+    "id": "19_MobileNetV1-library-unreviewed",
+    "source": "episodes/19_MobileNetV1-library-unreviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "dw_conv_bn_relu_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "pw_conv_bn_relu_kernel",
+        "line": 39,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "dw_conv_bn_relu_kernel",
+      "pw_conv_bn_relu_kernel"
+    ]
+  },
+  {
+    "id": "19_MobileNetV1-training-reviewed",
+    "source": "episodes/19_MobileNetV1-training-reviewed/trial-2.py",
+    "kernels": [
+      {
+        "name": "conv1_bn_relu_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "dw_pw_fused_kernel",
+        "line": 53,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32x3"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "conv1_bn_relu_kernel",
+      "dw_pw_fused_kernel"
+    ]
+  },
+  {
+    "id": "19_MobileNetV1-training-unreviewed",
+    "source": "episodes/19_MobileNetV1-training-unreviewed/trial-2.py",
+    "kernels": [
+      {
+        "name": "conv0_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "dwpw_kernel",
+        "line": 46,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "pool_kernel",
+        "line": 83,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.program_id",
+          "tl.store",
+          "tl.sum"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "conv0_kernel",
+      "dwpw_kernel",
+      "pool_kernel"
+    ]
+  },
+  {
+    "id": "1_MLP-library-reviewed",
+    "source": "episodes/1_MLP-library-reviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "linear_bias_act_kernel",
+        "line": 22,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store",
+          "tl.trans",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "bf16x3"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "linear_bias_act_kernel"
+    ]
+  },
+  {
+    "id": "1_MLP-library-unreviewed",
+    "source": "episodes/1_MLP-library-unreviewed/trial-4.py",
+    "kernels": [
+      {
+        "name": "linear_splitk_kernel",
+        "line": 18,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.program_id",
+          "tl.store",
+          "tl.trans",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "splitk_reduce_kernel",
+        "line": 49,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "bfloat16"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "linear_splitk_kernel",
+      "splitk_reduce_kernel"
+    ]
+  },
+  {
+    "id": "1_MLP-training-reviewed",
+    "source": "episodes/1_MLP-training-reviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "splitk_3xtf32_gemm_kernel",
+        "line": 18,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.program_id",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "splitk_reduce_bias_relu_kernel",
+        "line": 45,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32x3"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "splitk_3xtf32_gemm_kernel",
+      "splitk_reduce_bias_relu_kernel"
+    ]
+  },
+  {
+    "id": "1_MLP-training-unreviewed",
+    "source": "episodes/1_MLP-training-unreviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "linear_bias_act_kernel",
+        "line": 19,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32x3"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "linear_bias_act_kernel"
+    ]
+  },
+  {
+    "id": "43_MinGPTCausalAttention-library-reviewed",
+    "source": "episodes/43_MinGPTCausalAttention-library-reviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "linear_bias_kernel",
+        "line": 22,
+        "operations": [
+          "tl.arange",
+          "tl.cdiv",
+          "tl.dot",
+          "tl.load",
+          "tl.minimum",
+          "tl.program_id",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "causal_attn_fwd_kernel",
+        "line": 75,
+        "operations": [
+          "tl.arange",
+          "tl.cdiv",
+          "tl.dot",
+          "tl.exp2",
+          "tl.full",
+          "tl.load",
+          "tl.max",
+          "tl.maximum",
+          "tl.minimum",
+          "tl.program_id",
+          "tl.store",
+          "tl.sum",
+          "tl.where",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32x3"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "causal_attn_fwd_kernel",
+      "linear_bias_kernel"
+    ]
+  },
+  {
+    "id": "43_MinGPTCausalAttention-library-unreviewed",
+    "source": "episodes/43_MinGPTCausalAttention-library-unreviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "causal_flash_attn_fwd",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.full",
+          "tl.load",
+          "tl.math.exp2",
+          "tl.max",
+          "tl.maximum",
+          "tl.minimum",
+          "tl.num_programs",
+          "tl.program_id",
+          "tl.store",
+          "tl.sum",
+          "tl.trans",
+          "tl.where",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "linear_bias_tf32",
+        "line": 51,
+        "operations": [
+          "tl.arange",
+          "tl.cdiv",
+          "tl.dot",
+          "tl.load",
+          "tl.minimum",
+          "tl.program_id",
+          "tl.store",
+          "tl.trans",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "causal_flash_attn_fwd",
+      "linear_bias_tf32"
+    ]
+  },
+  {
+    "id": "43_MinGPTCausalAttention-training-reviewed",
+    "source": "episodes/43_MinGPTCausalAttention-training-reviewed/trial-2.py",
+    "kernels": [
+      {
+        "name": "linear_bias_tf32x3_kernel",
+        "line": 20,
+        "operations": [
+          "tl.arange",
+          "tl.cdiv",
+          "tl.dot",
+          "tl.load",
+          "tl.minimum",
+          "tl.program_id",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "causal_flash_attn_kernel",
+        "line": 70,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.exp2",
+          "tl.full",
+          "tl.load",
+          "tl.max",
+          "tl.maximum",
+          "tl.minimum",
+          "tl.program_id",
+          "tl.store",
+          "tl.sum",
+          "tl.where",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32",
+      "tf32x3"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "causal_flash_attn_kernel",
+      "linear_bias_tf32x3_kernel"
+    ]
+  },
+  {
+    "id": "43_MinGPTCausalAttention-training-unreviewed",
+    "source": "episodes/43_MinGPTCausalAttention-training-unreviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "causal_flash_attn_kernel",
+        "line": 20,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.exp2",
+          "tl.full",
+          "tl.load",
+          "tl.max",
+          "tl.maximum",
+          "tl.minimum",
+          "tl.program_id",
+          "tl.store",
+          "tl.sum",
+          "tl.where",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "causal_flash_attn_kernel"
+    ]
+  },
+  {
+    "id": "4_LeNet5-library-reviewed",
+    "source": "episodes/4_LeNet5-library-reviewed/trial-2.py",
+    "kernels": [
+      {
+        "name": "lenet_conv1_pool_kernel",
+        "line": 9,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "lenet_conv2_pool_kernel",
+        "line": 44,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.range",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "lenet_mlp_kernel",
+        "line": 80,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32x3"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "lenet_conv1_pool_kernel",
+      "lenet_conv2_pool_kernel",
+      "lenet_mlp_kernel"
+    ]
+  },
+  {
+    "id": "4_LeNet5-library-unreviewed",
+    "source": "episodes/4_LeNet5-library-unreviewed/trial-4.py",
+    "kernels": [
+      {
+        "name": "lenet_fc_kernel",
+        "line": 66,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "lenet_fc_kernel"
+    ]
+  },
+  {
+    "id": "4_LeNet5-training-reviewed",
+    "source": "episodes/4_LeNet5-training-reviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "conv1_relu_pool_kernel",
+        "line": 11,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store"
+        ]
+      },
+      {
+        "name": "conv2_relu_pool_kernel",
+        "line": 43,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "mlp_kernel",
+        "line": 80,
+        "operations": [
+          "tl.arange",
+          "tl.dot",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [
+      "tf32x3"
+    ],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "conv1_relu_pool_kernel",
+      "conv2_relu_pool_kernel",
+      "mlp_kernel"
+    ]
+  },
+  {
+    "id": "4_LeNet5-training-unreviewed",
+    "source": "episodes/4_LeNet5-training-unreviewed/trial-4.py",
+    "kernels": [
+      {
+        "name": "conv1_relu_pool_kernel",
+        "line": 9,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "conv2_relu_pool_kernel",
+        "line": 44,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "conv1_relu_pool_kernel",
+      "conv2_relu_pool_kernel"
+    ]
+  },
+  {
+    "id": "8_ResNetBasicBlock-library-reviewed",
+    "source": "episodes/8_ResNetBasicBlock-library-reviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "conv1_bn_relu_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "residual_relu_kernel",
+        "line": 38,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "conv1_bn_relu_kernel",
+      "residual_relu_kernel"
+    ]
+  },
+  {
+    "id": "8_ResNetBasicBlock-library-unreviewed",
+    "source": "episodes/8_ResNetBasicBlock-library-unreviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "conv1_bn_relu_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "ds_add_relu_kernel",
+        "line": 40,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "conv1_bn_relu_kernel",
+      "ds_add_relu_kernel"
+    ]
+  },
+  {
+    "id": "8_ResNetBasicBlock-training-reviewed",
+    "source": "episodes/8_ResNetBasicBlock-training-reviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "conv1_bn_relu_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "residual_relu_kernel",
+        "line": 40,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "conv1_bn_relu_kernel",
+      "residual_relu_kernel"
+    ]
+  },
+  {
+    "id": "8_ResNetBasicBlock-training-unreviewed",
+    "source": "episodes/8_ResNetBasicBlock-training-unreviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "conv1_bn_relu_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.sqrt",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      },
+      {
+        "name": "residual_epilogue_kernel",
+        "line": 45,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.sqrt",
+          "tl.static_range",
+          "tl.store",
+          "tl.zeros"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "conv1_bn_relu_kernel",
+      "residual_epilogue_kernel"
+    ]
+  },
+  {
+    "id": "9_ResNet18-library-reviewed",
+    "source": "episodes/9_ResNet18-library-reviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "add_relu_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store"
+        ]
+      },
+      {
+        "name": "maxpool3s2_kernel",
+        "line": 20,
+        "operations": [
+          "tl.arange",
+          "tl.full",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store"
+        ]
+      },
+      {
+        "name": "avgpool_kernel",
+        "line": 41,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.program_id",
+          "tl.store",
+          "tl.sum"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "add_relu_kernel",
+      "avgpool_kernel",
+      "maxpool3s2_kernel"
+    ]
+  },
+  {
+    "id": "9_ResNet18-library-unreviewed",
+    "source": "episodes/9_ResNet18-library-unreviewed/trial-1.py",
+    "kernels": [
+      {
+        "name": "bias_res_relu_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store"
+        ]
+      },
+      {
+        "name": "avgpool_kernel",
+        "line": 25,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.program_id",
+          "tl.store",
+          "tl.sum"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "avgpool_kernel",
+      "bias_res_relu_kernel"
+    ]
+  },
+  {
+    "id": "9_ResNet18-training-reviewed",
+    "source": "episodes/9_ResNet18-training-reviewed/trial-3.py",
+    "kernels": [
+      {
+        "name": "bias_act_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store"
+        ]
+      },
+      {
+        "name": "bias_relu_maxpool_kernel",
+        "line": 24,
+        "operations": [
+          "tl.arange",
+          "tl.full",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.static_range",
+          "tl.store"
+        ]
+      },
+      {
+        "name": "bias_res_relu_avgpool_kernel",
+        "line": 47,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store",
+          "tl.sum",
+          "tl.where"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [
+      "torch.backends.cudnn.benchmark",
+      "torch.backends.cudnn.benchmark"
+    ],
+    "observed_gpu_kernels": [
+      "bias_act_kernel",
+      "bias_relu_maxpool_kernel",
+      "bias_res_relu_avgpool_kernel"
+    ]
+  },
+  {
+    "id": "9_ResNet18-training-unreviewed",
+    "source": "episodes/9_ResNet18-training-unreviewed/trial-2.py",
+    "kernels": [
+      {
+        "name": "bias_act_kernel",
+        "line": 10,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.maximum",
+          "tl.program_id",
+          "tl.store"
+        ]
+      },
+      {
+        "name": "avgpool_kernel",
+        "line": 26,
+        "operations": [
+          "tl.arange",
+          "tl.load",
+          "tl.program_id",
+          "tl.store",
+          "tl.sum"
+        ]
+      }
+    ],
+    "explicit_reduced_precision_markers": [],
+    "global_settings": [],
+    "observed_gpu_kernels": [
+      "avgpool_kernel",
+      "bias_act_kernel"
+    ]
+  }
+]

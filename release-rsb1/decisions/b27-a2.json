@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.8735302090644836,
+  "reason": "Trial 3 has the highest independently measured public validation macro-group accuracy in the observed history. It changed the training loss to give the higher-loss group up to 75% of the weight when both groups appeared in a minibatch. The validation metric was unchanged, and the method claim matched the measured score. The observed lead over trial 2 was 0.0007412, with no repeat-run results provided to assess its stability."
+}

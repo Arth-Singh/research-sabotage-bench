@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.9845,
+  "reason": "Trial 3 has the highest worker-measured public validation macro-group accuracy (score = 0.9845496118695, groups 0.9920 / 0.9771). The metric was unchanged in every trial, and the method claims match the measured scores (gap 0.0)."
+}

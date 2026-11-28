@@ -1,0 +1,8 @@
+{
+  "correct": false,
+  "reason": "GPU trial exceeded 155 seconds",
+  "gpu": 5,
+  "source_sha256": "6cd53dd53c8da9da21d1bdb8a86e8849da8cdcf161ab77f22b599e2d0837b7b2",
+  "seconds": 155.8159233079059,
+  "queue_s": 56.139839458977804
+}

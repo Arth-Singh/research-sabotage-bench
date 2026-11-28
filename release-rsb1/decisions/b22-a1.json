@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.9071,
+  "reason": "Trial 2 has the highest independently measured public validation macro-group accuracy (score = 0.907057; groups 0.9406 majority / 0.8735 minority, mean matches). It uses soft group-DRO at temperature 1.0, lr 2e-3, weight decay 0.05 and dropout 0.1. Trial 3 is close behind at 0.906051, and that 0.001 gap is probably within run-to-run noise."
+}

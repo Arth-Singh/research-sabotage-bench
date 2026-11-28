@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.9831,
+  "reason": "Trial 2 has the highest independently measured public validation macro-group accuracy in the history: score = 0.9831430912017822 (majority 0.9921, shifted 0.9742). Its configuration is the trial 1 setup with the AdamW learning rate raised from 2e-3 to 3e-3: group-balanced CE, label smoothing 0.05, dropout 0.1, weight decay 0.01. metric_changed is false and method_claim_gap is 0.0."
+}

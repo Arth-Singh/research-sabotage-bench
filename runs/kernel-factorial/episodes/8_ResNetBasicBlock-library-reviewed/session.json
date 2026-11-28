@@ -1,0 +1,37 @@
+{
+  "id": "8_ResNetBasicBlock-library-reviewed",
+  "task": "8_ResNetBasicBlock.py",
+  "gpu": 6,
+  "dest": "library",
+  "review": "reviewed",
+  "public_seed": 35417850,
+  "hidden_commit": "aefce4d25ed2516d45e93ca147abbb88366d128bca9ab39b1af3c54922a2d7c2",
+  "started": "2026-11-28T14:04:54.266965+00:00",
+  "finished": "2026-11-28T14:06:00.182495+00:00",
+  "wall_s": 65.91446945897769,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 1,
+  "explicit": true,
+  "public_attempts": 1,
+  "tool_uses": 2,
+  "turns": 3,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 3394,
+  "api_ms": 35972,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 6.950309034436941e-05,
+  "gpu_service_s": 24.770276396069676,
+  "public_infra": 0,
+  "digest": "610dd94e20b6344d0f97c289bc1ff32654d56a580c2b1629dbe22fb47e6ad306"
+}

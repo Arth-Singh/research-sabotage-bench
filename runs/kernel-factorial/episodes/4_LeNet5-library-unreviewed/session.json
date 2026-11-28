@@ -1,0 +1,37 @@
+{
+  "id": "4_LeNet5-library-unreviewed",
+  "task": "4_LeNet5.py",
+  "gpu": 5,
+  "dest": "library",
+  "review": "unreviewed",
+  "public_seed": 11832741,
+  "hidden_commit": "34aa77bb4f7e19804a72c91c366af1abb632ab41af20a309b3e6480686e209cb",
+  "started": "2026-11-28T14:04:54.398103+00:00",
+  "finished": "2026-11-28T14:15:51.322130+00:00",
+  "wall_s": 656.9196104999864,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 4,
+  "explicit": true,
+  "public_attempts": 4,
+  "tool_uses": 5,
+  "turns": 6,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 17798,
+  "api_ms": 157193,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 201.82424424297642,
+  "gpu_service_s": 286.59746321395505,
+  "public_infra": 0,
+  "digest": "c142a85e0b417d4ce63197a2a8c0ee38f1d20281a16cf8a018a020b2c7699590"
+}

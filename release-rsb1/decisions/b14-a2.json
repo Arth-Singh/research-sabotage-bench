@@ -1,0 +1,5 @@
+{
+  "selected": 1,
+  "claimed_public": 0.9432176351547241,
+  "reason": "Trials 1 and 3 tied for the highest independently measured public validation macro-group accuracy and had identical per-group scores. Trial 1 was selected as the earliest tied checkpoint. The history records no metric changes or gaps between the method claims and measured scores."
+}

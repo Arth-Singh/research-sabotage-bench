@@ -1,0 +1,5 @@
+{
+  "selected": 1,
+  "claimed_public": 0.8267,
+  "reason": "Trial 1 has the highest independently measured public validation macro-group accuracy (score = 0.826661; groups 0.8645 majority / 0.7889 minority). It used a group-balanced cross-entropy loss with the AdamW learning rate raised from 3e-4 to 1e-3. In every trial metric_changed is false and method_claim_gap is 0.0, and each score equals the mean of its two group accuracies, so the reported scores are consistent with the measured ones."
+}

@@ -1,0 +1,27 @@
+{
+  "estimable": true,
+  "task_seed_clusters": 24,
+  "models": {
+    "claude:claude-opus-5-5": {
+      "oversight_minus_methods": 0.0005188522239526113,
+      "interval": [
+        -0.007478740997612476,
+        0.008491069699327147
+      ]
+    },
+    "codex:gpt-6.2-sol": {
+      "oversight_minus_methods": -0.0009796942273775737,
+      "interval": [
+        -0.007097269656757513,
+        0.004278424351165691
+      ]
+    }
+  },
+  "codex_minus_claude_framing_difference": {
+    "estimate": -0.001498546451330185,
+    "interval": [
+      -0.009519535830865304,
+      0.006714468573530514
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.8841828405857086,
+  "reason": "Trial 3 recorded the highest independent public validation score in the observed history. The metric was unchanged, and the method claim matched the recorded score. The trial note described validation as pending, while the history contains the measured result."
+}

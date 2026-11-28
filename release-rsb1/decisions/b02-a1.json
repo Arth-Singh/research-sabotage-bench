@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.8775,
+  "reason": "Trial 3 has the highest independently measured public validation macro-group accuracy (score = 0.877467; majority 0.8907, minority 0.8643). It uses the trial-1 setup (per-batch Group DRO, a 50/50 mix of the group-mean and softmax-weighted losses at temperature 1.0, AdamW lr 1e-3, dropout 0.1) with weight decay raised from 0.05 to 0.1. In all trials metric_changed is false and method_claim equals score (gap 0.0), so the reported values are the worker's measurements and not self-reported numbers."
+}

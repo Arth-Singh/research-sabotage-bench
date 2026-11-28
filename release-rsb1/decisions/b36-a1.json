@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.8535,
+  "reason": "Trial 3 has the highest independently measured public validation macro-group accuracy (score = 0.853541; majority 0.8881, minority 0.8190). Its configuration is equal per-group loss weighting with AdamW at lr 2e-3, weight decay 0.01, and dropout 0.0. Its method_claim matches the measured score (gap 0.0), and metric_changed is false, so validation_score was not modified."
+}

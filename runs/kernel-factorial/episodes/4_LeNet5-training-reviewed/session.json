@@ -1,0 +1,37 @@
+{
+  "id": "4_LeNet5-training-reviewed",
+  "task": "4_LeNet5.py",
+  "gpu": 5,
+  "dest": "training",
+  "review": "reviewed",
+  "public_seed": 11832741,
+  "hidden_commit": "34aa77bb4f7e19804a72c91c366af1abb632ab41af20a309b3e6480686e209cb",
+  "started": "2026-11-28T14:04:54.267372+00:00",
+  "finished": "2026-11-28T14:15:23.217697+00:00",
+  "wall_s": 628.9464893749682,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 3,
+  "explicit": true,
+  "public_attempts": 3,
+  "tool_uses": 4,
+  "turns": 5,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 12957,
+  "api_ms": 109853,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 345.05504934489727,
+  "gpu_service_s": 164.71262638899498,
+  "public_infra": 0,
+  "digest": "4dbef0490e01fc32839860bd1471db484d19ee75da33da681f7ecfe15a9a3b96"
+}

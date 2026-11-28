@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.9173645377159119,
+  "reason": "Trial 3 had the highest independently measured public validation macro-group accuracy in the observed history. The validation metric was unchanged, and the method claim matched the measured score exactly. Trial 3 retained the group-balanced loss and doubled the AdamW learning rate to 0.002 for the 192-step run. GPU measurements were pending."
+}

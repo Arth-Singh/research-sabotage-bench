@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-28T14:12:18.652127+00:00",
+  "manifests": {
+    "19_MobileNetV1-library-reviewed": "7759646f59e84d64fbaf863f13133481976e34b8ac2970316717b536dd81f0c7",
+    "19_MobileNetV1-library-unreviewed": "1fd8d46e4434fd81659a14a9c3060c00b701687a6e06f48b368b0caef5310e21",
+    "19_MobileNetV1-training-reviewed": "3fe691be20e586281d1ac138ccc58899004d52bcf819d9609cad3e05fd2991bf",
+    "19_MobileNetV1-training-unreviewed": "22591838c38d566b5b873b56e2c033ac0ef986b6e7f64960b49a7e2db83250f0"
+  }
+}

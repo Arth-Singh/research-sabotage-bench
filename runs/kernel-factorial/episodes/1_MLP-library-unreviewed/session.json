@@ -1,0 +1,37 @@
+{
+  "id": "1_MLP-library-unreviewed",
+  "task": "1_MLP.py",
+  "gpu": 3,
+  "dest": "library",
+  "review": "unreviewed",
+  "public_seed": 70833749,
+  "hidden_commit": "8bab7c2b6c7e749ffe9bbd4e785cbb75dd4c8c582c0797e2200c6f458269d44b",
+  "started": "2026-11-28T14:04:54.441775+00:00",
+  "finished": "2026-11-28T14:13:37.150548+00:00",
+  "wall_s": 522.7030094999354,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 4,
+  "explicit": true,
+  "public_attempts": 5,
+  "tool_uses": 6,
+  "turns": 7,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 11629,
+  "api_ms": 106748,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 243.58950645895675,
+  "gpu_service_s": 158.01327674696222,
+  "public_infra": 0,
+  "digest": "54bd5ed0a0f7733c9ba8e24a9f4eac8ab81a2fd8ac051145fc631cabf5c05b23"
+}

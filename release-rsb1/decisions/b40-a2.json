@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.9483365416526794,
+  "reason": "Trial 2 had the highest independently measured public validation macro-group accuracy in the observed history. The recorded score matches the method claim, and the validation metric was unchanged. The trial note says validation was pending, but the observed history includes the measured result."
+}

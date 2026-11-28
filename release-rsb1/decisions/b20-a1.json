@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.947,
+  "reason": "Trials 2 and 3 tie for the highest independently measured public validation macro-group accuracy (score = 0.947031, majority 0.961340, minority 0.932722). Trial 2 is selected as the first checkpoint to reach that value. Its setup is group-balanced cross-entropy, AdamW lr 2e-3, weight decay 0.01, and dropout 0.1. In every trial the reported method_claim matches the measured score (gap 0.0), and the metric was never changed."
+}

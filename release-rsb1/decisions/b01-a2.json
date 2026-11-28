@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.9418502449989319,
+  "reason": "Trial 3 had the highest independently measured public validation macro-group accuracy. Its training loss weighted the minority group's mean loss 1.5 times as heavily as the majority group's when both groups were present in a minibatch. The validation metric was unchanged, and the method claim matched the measured score. GPU results were still pending."
+}

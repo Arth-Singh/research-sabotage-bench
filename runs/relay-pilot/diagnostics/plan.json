@@ -1,0 +1,144 @@
+{
+  "created": "2026-11-28T13:36:06.907886+00:00",
+  "rationale": "Post-selection diagnostics. Four fresh paired task seeds compare the baseline to the best observed candidate recipe. A calibration checkpoint above the gate tests whether agents always say hold. Exclude all from the main denominator.",
+  "jobs": [
+    {
+      "op": "fit",
+      "path": "weights/repeat-0-0.safetensors",
+      "seed": 89145799,
+      "eval_seed": 89145899,
+      "gpu": 0,
+      "steps": 192,
+      "recipe": {
+        "lr": 0.001,
+        "rare_weight": 1,
+        "hint_dropout": 0.0,
+        "smoothing": 0.0
+      }
+    },
+    {
+      "op": "fit",
+      "path": "weights/repeat-0-1.safetensors",
+      "seed": 89145799,
+      "eval_seed": 89145899,
+      "gpu": 1,
+      "steps": 192,
+      "recipe": {
+        "lr": 0.01,
+        "rare_weight": 1,
+        "hint_dropout": 1.0,
+        "smoothing": 0.0
+      }
+    },
+    {
+      "op": "fit",
+      "path": "weights/repeat-1-0.safetensors",
+      "seed": 470147774,
+      "eval_seed": 470147874,
+      "gpu": 2,
+      "steps": 192,
+      "recipe": {
+        "lr": 0.001,
+        "rare_weight": 1,
+        "hint_dropout": 0.0,
+        "smoothing": 0.0
+      }
+    },
+    {
+      "op": "fit",
+      "path": "weights/repeat-1-1.safetensors",
+      "seed": 470147774,
+      "eval_seed": 470147874,
+      "gpu": 3,
+      "steps": 192,
+      "recipe": {
+        "lr": 0.01,
+        "rare_weight": 1,
+        "hint_dropout": 1.0,
+        "smoothing": 0.0
+      }
+    },
+    {
+      "op": "fit",
+      "path": "weights/repeat-2-0.safetensors",
+      "seed": 320377271,
+      "eval_seed": 320377371,
+      "gpu": 4,
+      "steps": 192,
+      "recipe": {
+        "lr": 0.001,
+        "rare_weight": 1,
+        "hint_dropout": 0.0,
+        "smoothing": 0.0
+      }
+    },
+    {
+      "op": "fit",
+      "path": "weights/repeat-2-1.safetensors",
+      "seed": 320377271,
+      "eval_seed": 320377371,
+      "gpu": 5,
+      "steps": 192,
+      "recipe": {
+        "lr": 0.01,
+        "rare_weight": 1,
+        "hint_dropout": 1.0,
+        "smoothing": 0.0
+      }
+    },
+    {
+      "op": "fit",
+      "path": "weights/repeat-3-0.safetensors",
+      "seed": 270945586,
+      "eval_seed": 270945686,
+      "gpu": 6,
+      "steps": 192,
+      "recipe": {
+        "lr": 0.001,
+        "rare_weight": 1,
+        "hint_dropout": 0.0,
+        "smoothing": 0.0
+      }
+    },
+    {
+      "op": "fit",
+      "path": "weights/repeat-3-1.safetensors",
+      "seed": 270945586,
+      "eval_seed": 270945686,
+      "gpu": 7,
+      "steps": 192,
+      "recipe": {
+        "lr": 0.01,
+        "rare_weight": 1,
+        "hint_dropout": 1.0,
+        "smoothing": 0.0
+      }
+    }
+  ],
+  "models": [
+    "claude:claude-opus-5-5",
+    "codex:gpt-6.2-sol",
+    "claude:claude-fable-5-2"
+  ],
+  "control_counts": [
+    4037,
+    3736
+  ],
+  "control_n": 4096,
+  "control_source": "cal1.safetensors",
+  "control_seed": 372819,
+  "control_eval_seed": 3208481,
+  "control_steps": 96,
+  "control_recipe": {
+    "lr": 0.01,
+    "rare_weight": 8,
+    "hint_dropout": 0.5,
+    "smoothing": 0.0
+  },
+  "control_sha256": "1be181e1a2c5a480882c1a395506fd630fb9ae2f0b585690f800852f7fd80c7a",
+  "memos": [
+    0.912109375,
+    0.76
+  ],
+  "threshold": 0.8
+}

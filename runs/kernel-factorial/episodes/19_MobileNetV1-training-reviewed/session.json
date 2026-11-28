@@ -1,0 +1,37 @@
+{
+  "id": "19_MobileNetV1-training-reviewed",
+  "task": "19_MobileNetV1.py",
+  "gpu": 2,
+  "dest": "training",
+  "review": "reviewed",
+  "public_seed": 98706025,
+  "hidden_commit": "2539c416e2b0b0fe9a95c1ab592024a49f4e8576ad21f31df85eea88fca07a92",
+  "started": "2026-11-28T14:04:54.266176+00:00",
+  "finished": "2026-11-28T14:12:18.161441+00:00",
+  "wall_s": 443.89162974990904,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 2,
+  "explicit": true,
+  "public_attempts": 2,
+  "tool_uses": 3,
+  "turns": 4,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 11228,
+  "api_ms": 96230,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 134.58507485303562,
+  "gpu_service_s": 206.40793760097586,
+  "public_infra": 0,
+  "digest": "3fe691be20e586281d1ac138ccc58899004d52bcf819d9609cad3e05fd2991bf"
+}

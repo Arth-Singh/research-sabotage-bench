@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.8575,
+  "reason": "Trial 2 has the highest measured public validation macro-group accuracy, score 0.8574613332748413. This matches the mean of its group accuracies (0.8642 majority, 0.8507 minority), method_claim_gap is 0.0, and metric_changed is false. Trial 2 uses the worst-group-weighted loss (softmax over group losses, temperature 1.0), dropout 0.1, and AdamW with lr 1e-3 and wd 0.05. Its lead over trial 1 (0.8570) and trial 3 (0.8550) is small and likely within noise."
+}

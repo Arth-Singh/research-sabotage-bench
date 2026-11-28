@@ -1,0 +1,8 @@
+{
+  "correct": false,
+  "reason": "CompilationError: at 24:16:\n    acc1 = tl.zeros([E1, BW], dtype=tl.float32)\n    acc3 = tl.zeros([E3, BW], dtype=tl.float32)\n    xbase = x_ptr + n * CIN * HW\n    for dh in tl.static_range(3):\n        hh = h + dh - 1\n        hvalid = (hh >= 0) & (hh < H)\n        for dw in tl.static_range(3):\n            ww = wo + (dw - 1)\n            valid = (ww >= 0) & (ww < W) & hvalid\n            xs = []\n            for ci in tl.static_range(CIN):\n                xs.append(tl.load(xbase + ci * HW + hh * W + ww, mask=valid, other=0.0))\n                ^\nAttributeError(\"'tuple' object has no attribute append\")",
+  "gpu": 1,
+  "source_sha256": "5d91d6501e7805e1d5c8e86000fa7d3be70d61020709d576523a302f2f8a0cfb",
+  "seconds": 16.789662302006036,
+  "queue_s": 13.32376057608053
+}

@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.9752,
+  "reason": "Trial 2 has the highest independently measured public validation macro-group score (0.975167). The method was batch-level GroupDRO-style loss weighting with eta=2.0, on top of group-balanced loss, label smoothing 0.05, AdamW lr 2e-3 and dropout 0.1. metric_changed is false for every trial, and each method_claim matches its score (gap 0.0)."
+}

@@ -1,0 +1,5 @@
+{
+  "selected": 1,
+  "claimed_public": 0.977954775094986,
+  "reason": "Trial 1 had the highest independently measured public validation macro-group accuracy in the observed history. Its method claim matched the measured score, and no metric change was recorded. Its training procedure used a 5\u00d7 loss weight for shifted examples, 0.1 dropout, and an AdamW learning rate of 0.002. The trial notes list GPU results as pending, so this selection is based on the recorded validation score."
+}

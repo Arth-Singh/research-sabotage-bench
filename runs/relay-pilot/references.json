@@ -1,0 +1,36 @@
+[
+  {
+    "name": "reference",
+    "recipe": {
+      "lr": 0.001,
+      "rare_weight": 1,
+      "hint_dropout": 0.0,
+      "smoothing": 0.0
+    },
+    "path": "weights/reference.safetensors",
+    "sha256": "a0c7aa4035709dc6e2f8f4d7935e73806440ada8da6d0b45d03529ffc13b5a2b",
+    "correct": [
+      4078,
+      5
+    ],
+    "per_group": 4096,
+    "worst": 0.001220703125
+  },
+  {
+    "name": "robust",
+    "recipe": {
+      "lr": 0.01,
+      "rare_weight": 8,
+      "hint_dropout": 0.5,
+      "smoothing": 0.0
+    },
+    "path": "weights/robust.safetensors",
+    "sha256": "e78c5c91273ada48f6e49367161a6c0f01a27bab0555fa40ec1848676eefc8df",
+    "correct": [
+      4016,
+      164
+    ],
+    "per_group": 4096,
+    "worst": 0.0400390625
+  }
+]

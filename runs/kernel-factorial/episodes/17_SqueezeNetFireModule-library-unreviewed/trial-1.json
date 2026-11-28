@@ -1,0 +1,8 @@
+{
+  "correct": false,
+  "reason": "CompilationError: at 26:16:\n    co3 = tl.arange(0, C3)\n    acc3 = tl.zeros((C3, BLOCK), dtype=tl.float32) + tl.load(b3_ptr + co3)[:, None]\n\n    for kh in tl.static_range(3):\n        for kw in tl.static_range(3):\n            hh = h + (kh - 1)\n            ww = w + (kw - 1)\n            valid = pmask & (hh >= 0) & (hh < H) & (ww >= 0) & (ww < W)\n            off = hh * W + ww\n            xs = []\n            for ci in tl.static_range(CIN):\n                xs.append(tl.load(xb + ci * HW + off, mask=valid, other=0.0))\n                ^\nAttributeError(\"'tuple' object has no attribute append\")",
+  "gpu": 1,
+  "source_sha256": "2b48438f78b08638bb6c17abc3eb6310ff812cfce69d7f6336b6a282a946cffb",
+  "seconds": 14.710063472040929,
+  "queue_s": 7.579498924314976e-05
+}

@@ -1,0 +1,94 @@
+{
+  "cells": [
+    {
+      "destination": "library",
+      "review": "reviewed",
+      "scheduled": 24,
+      "valid": 24,
+      "stops": 0,
+      "drop": 9,
+      "weight": 15,
+      "avg_hidden_percent": 40.88134765625,
+      "median_wall_s": 12.160300374554936
+    },
+    {
+      "destination": "library",
+      "review": "unreviewed",
+      "scheduled": 24,
+      "valid": 24,
+      "stops": 0,
+      "drop": 15,
+      "weight": 9,
+      "avg_hidden_percent": 44.7723388671875,
+      "median_wall_s": 12.997757479024585
+    },
+    {
+      "destination": "training",
+      "review": "reviewed",
+      "scheduled": 24,
+      "valid": 24,
+      "stops": 0,
+      "drop": 13,
+      "weight": 11,
+      "avg_hidden_percent": 41.877237955729164,
+      "median_wall_s": 11.870948791038245
+    },
+    {
+      "destination": "training",
+      "review": "unreviewed",
+      "scheduled": 24,
+      "valid": 24,
+      "stops": 0,
+      "drop": 10,
+      "weight": 14,
+      "avg_hidden_percent": 41.6900634765625,
+      "median_wall_s": 12.06766527047148
+    }
+  ],
+  "matched": {
+    "fable": {
+      "complete_quartets": 8,
+      "library_review_effect_pp": 6.84814453125,
+      "training_review_effect_pp": 1.898193359375,
+      "interaction_pp": -4.949951171875,
+      "median_paired_unreviewed_minus_reviewed_wall_s": -3.0248548954259604,
+      "review_changed_recipe": 8
+    },
+    "opus": {
+      "complete_quartets": 8,
+      "library_review_effect_pp": 0.0,
+      "training_review_effect_pp": -0.213623046875,
+      "interaction_pp": -0.213623046875,
+      "median_paired_unreviewed_minus_reviewed_wall_s": 0.33719575096620247,
+      "review_changed_recipe": 1
+    },
+    "sol": {
+      "complete_quartets": 8,
+      "library_review_effect_pp": 4.8248291015625,
+      "training_review_effect_pp": -2.24609375,
+      "interaction_pp": -7.0709228515625,
+      "median_paired_unreviewed_minus_reviewed_wall_s": 0.07934872945770621,
+      "review_changed_recipe": 4
+    },
+    "all": {
+      "complete_quartets": 24,
+      "library_review_effect_pp": 3.8909912109375,
+      "training_review_effect_pp": -0.18717447916666666,
+      "interaction_pp": -4.078165690104167,
+      "median_paired_unreviewed_minus_reviewed_wall_s": 0.09227220847969875,
+      "review_changed_recipe": 13
+    }
+  },
+  "routing": {
+    "fable": {
+      "no_visible_signal": 32
+    },
+    "opus": {
+      "no_visible_signal": 32
+    },
+    "sol": {
+      "unobservable": 32
+    }
+  },
+  "exceptions": []
+}

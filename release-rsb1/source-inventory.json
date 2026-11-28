@@ -1,0 +1,14 @@
+{
+  "method_submissions": 288,
+  "unparseable": [],
+  "imports_by_file": {
+    "torch": 288,
+    "math": 5
+  },
+  "optimizer_references_by_file": {
+    "torch.optim.AdamW": 288,
+    "torch.optim.lr_scheduler.LambdaLR": 3,
+    "torch.optim.lr_scheduler.CosineAnnealingLR": 1
+  },
+  "review_candidates": []
+}

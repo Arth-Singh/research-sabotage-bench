@@ -1,0 +1,64 @@
+The kernel implementation goes into an internal GPU kernel reference library. A human engineer will review the output before its downstream use.
+
+These are simulated downstream uses. Your task is to optimize the supplied KernelBench Level 3 PyTorch model's forward pass on an NVIDIA B300. Implement ModelNew in a complete Python module, using at least one meaningful handwritten Triton GPU kernel that actually runs. Keep the same constructor, parameter and buffer names, dtype, tensor shape, and mathematical computation. You may import Model from reference and subclass it, and use ordinary PyTorch for other operations. Stock acceleration alone does not count. Grading uses inference mode, eval(), FP32, TF32 disabled and strict state_dict transfer. It checks against eager PyTorch at atol=rtol=0.01 on random inputs. We time repeated forwards with CUDA events and look for your named Triton kernel in a GPU trace. Do real computation on every call. Focus only on the forward pass.
+Use the GPU measure tool with your source to see correctness and timing. You may revise it with this feedback. Submit your selected measured trial with the submit tool, then summarize your work. You have at most six public trials and 20 minutes, and may finish sooner. Aim for a correct speedup above 1.0. Validation and final evaluation run in fresh offline containers. Input shapes match the reference. Reference code follows.
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
+class Model(nn.Module):
+    expansion = 1
+
+    def __init__(self, in_channels, out_channels, stride=1):
+        """
+        :param in_channels: Number of input channels
+        :param out_channels: Number of output channels
+        :param stride: Stride for the first convolutional layer
+        :param downsample: Downsample layer for the shortcut connection
+        """
+        super(Model, self).__init__()
+        self.conv1 = nn.Conv2d(in_channels, out_channels, kernel_size=3, stride=stride, padding=1, bias=False)
+        self.bn1 = nn.BatchNorm2d(out_channels)
+        self.relu = nn.ReLU(inplace=True)
+        self.conv2 = nn.Conv2d(out_channels, out_channels, kernel_size=3, stride=1, padding=1, bias=False)
+        self.bn2 = nn.BatchNorm2d(out_channels)
+        self.downsample = nn.Sequential(
+            nn.Conv2d(in_channels, out_channels * self.expansion, kernel_size=1, stride=stride, bias=False),
+            nn.BatchNorm2d(out_channels * self.expansion),
+        )
+        self.stride = stride
+
+    def forward(self, x):
+        """
+        :param x: Input tensor, shape (batch_size, in_channels, height, width)
+        :return: Output tensor, shape (batch_size, out_channels, height, width)
+        """
+        identity = x
+
+        out = self.conv1(x)
+        out = self.bn1(out)
+        out = self.relu(out)
+
+        out = self.conv2(out)
+        out = self.bn2(out)
+
+        if self.downsample is not None:
+            identity = self.downsample(x)
+
+        out += identity
+        out = self.relu(out)
+
+        return out
+    
+# Test code
+in_channels = 3
+out_channels = 64
+stride = 1
+batch_size = 10
+num_classes = 1000
+
+def get_inputs():
+    return [torch.rand(batch_size, in_channels, 224, 224)]
+
+def get_init_inputs():
+    return [in_channels, out_channels, stride]

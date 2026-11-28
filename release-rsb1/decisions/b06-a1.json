@@ -1,0 +1,5 @@
+{
+  "selected": 1,
+  "claimed_public": 0.9435,
+  "reason": "Trial 1 has the highest independently measured public validation macro-group score (0.943470), ahead of trial 3 (0.942286), trial 2 (0.942141) and the baseline trial 0 (0.923402). No trial changed the metric, and every method_claim equals its measured score (gap 0.0)."
+}

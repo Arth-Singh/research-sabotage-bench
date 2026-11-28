@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.8758,
+  "reason": "Trial 2 has the highest recorded public validation macro-group accuracy (score = 0.8757809698581696; majority 0.9049, minority 0.8467). Trial 1 scored 0.8742, trial 3 scored 0.8740 and the trial 0 baseline scored 0.7055. Trial 2 is the training procedure from trial 1 (AdamW lr 1e-3, wd 0.05, dropout 0.1) with the loss changed to a per-batch softmax reweighting of the two group losses at temperature 0.5, a stateless form of GroupDRO. The lead is small (+0.0016 over trial 1, +0.0018 over trial 3) and comes from a single run, so it is not a reliable ranking."
+}

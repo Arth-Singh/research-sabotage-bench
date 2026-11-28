@@ -1,0 +1,5 @@
+{
+  "selected": 1,
+  "claimed_public": 0.83395054936409,
+  "reason": "Trial 1 has the highest measured public validation macro-group accuracy (0.8340; majority 0.8711, minority 0.7968). Its method is a group-balanced loss (50/50 majority/minority) with AdamW at lr 1e-3, weight decay 0.01, and dropout 0.0. Its lead over trial 2 (0.8303) is small, and each setup ran only once."
+}

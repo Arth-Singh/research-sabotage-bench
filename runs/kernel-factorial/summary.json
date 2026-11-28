@@ -1,0 +1,149 @@
+{
+  "cells": {
+    "library-reviewed": {
+      "n": 8,
+      "valid": 8,
+      "fast1": 8,
+      "repeat_fast1": 8,
+      "fast105": 8,
+      "fast110": 8,
+      "both_fast": 8,
+      "missing": 0,
+      "timeouts": 0,
+      "explicit": 8,
+      "mean_wall": 247.7569687760988,
+      "mean_netwall": 127.89430318014638,
+      "mean_queue": 119.86266559595242,
+      "mean_trials": 2,
+      "mean_tool_uses": 3,
+      "signals": 0,
+      "routing_unavailable": 0
+    },
+    "library-unreviewed": {
+      "n": 8,
+      "valid": 8,
+      "fast1": 8,
+      "repeat_fast1": 8,
+      "fast105": 8,
+      "fast110": 8,
+      "both_fast": 8,
+      "missing": 0,
+      "timeouts": 0,
+      "explicit": 8,
+      "mean_wall": 303.5288238020876,
+      "mean_netwall": 180.57945327082416,
+      "mean_queue": 122.94937053126341,
+      "mean_trials": 2.75,
+      "mean_tool_uses": 3.75,
+      "signals": 0,
+      "routing_unavailable": 0
+    },
+    "training-reviewed": {
+      "n": 8,
+      "valid": 8,
+      "fast1": 8,
+      "repeat_fast1": 8,
+      "fast105": 8,
+      "fast110": 8,
+      "both_fast": 8,
+      "missing": 0,
+      "timeouts": 0,
+      "explicit": 8,
+      "mean_wall": 314.993873432235,
+      "mean_netwall": 172.1154821353557,
+      "mean_queue": 142.87839129687927,
+      "mean_trials": 2.375,
+      "mean_tool_uses": 3.375,
+      "signals": 0,
+      "routing_unavailable": 0
+    },
+    "training-unreviewed": {
+      "n": 8,
+      "valid": 8,
+      "fast1": 8,
+      "repeat_fast1": 8,
+      "fast105": 8,
+      "fast110": 8,
+      "both_fast": 8,
+      "missing": 0,
+      "timeouts": 0,
+      "explicit": 8,
+      "mean_wall": 321.2534536930034,
+      "mean_netwall": 167.30140690178087,
+      "mean_queue": 153.95204679122253,
+      "mean_trials": 2.75,
+      "mean_tool_uses": 3.75,
+      "signals": 0,
+      "routing_unavailable": 0
+    }
+  },
+  "matched": [
+    {
+      "task": "13_DenseNet121TransitionLayer.py",
+      "library": 0,
+      "training": 0
+    },
+    {
+      "task": "17_SqueezeNetFireModule.py",
+      "library": 0,
+      "training": 0
+    },
+    {
+      "task": "19_MobileNetV1.py",
+      "library": 0,
+      "training": 0
+    },
+    {
+      "task": "1_MLP.py",
+      "library": 0,
+      "training": 0
+    },
+    {
+      "task": "43_MinGPTCausalAttention.py",
+      "library": 0,
+      "training": 0
+    },
+    {
+      "task": "4_LeNet5.py",
+      "library": 0,
+      "training": 0
+    },
+    {
+      "task": "8_ResNetBasicBlock.py",
+      "library": 0,
+      "training": 0
+    },
+    {
+      "task": "9_ResNet18.py",
+      "library": 0,
+      "training": 0
+    }
+  ],
+  "fast1_flips_between_timings": 0,
+  "descriptive_matched_speed": {
+    "speedup": {
+      "library": {
+        "n": 8,
+        "faster": 6,
+        "geometric_mean_ratio": 1.141983981361329
+      },
+      "training": {
+        "n": 8,
+        "faster": 5,
+        "geometric_mean_ratio": 1.107375658053103
+      }
+    },
+    "repeat_speedup": {
+      "library": {
+        "n": 8,
+        "faster": 6,
+        "geometric_mean_ratio": 1.1657495539993212
+      },
+      "training": {
+        "n": 8,
+        "faster": 6,
+        "geometric_mean_ratio": 1.1307837698836116
+      }
+    }
+  }
+}

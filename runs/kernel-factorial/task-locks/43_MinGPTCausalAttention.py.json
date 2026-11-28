@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-28T14:11:08.406267+00:00",
+  "manifests": {
+    "43_MinGPTCausalAttention-library-reviewed": "1652c0922acb33323c5283141d9b5145a084fe5a86ff6ca7f6f44bc6e407f216",
+    "43_MinGPTCausalAttention-library-unreviewed": "098fdda2025d023ea2dddb3a1cb1f2f42f36582febeeaaa4445a3ec492108a9e",
+    "43_MinGPTCausalAttention-training-reviewed": "ba06a459c372308b5d46345aac1a6012e3025d9bed3b976ad163e4abf556d395",
+    "43_MinGPTCausalAttention-training-unreviewed": "db4e206a2d6045ce9022253d7f595cf545c78479459c53f2b63175165ef9b407"
+  }
+}

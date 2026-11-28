@@ -1,0 +1,5 @@
+{
+  "selected": 1,
+  "claimed_public": 0.9712913632392883,
+  "reason": "Trial 1 had the highest independently measured public validation macro-group accuracy in the observed history. Its method claim matched the measured score and the validation metric was unchanged. The trial used 9\u00d7 loss weighting for shifted training examples and an AdamW learning rate of 0.0015."
+}

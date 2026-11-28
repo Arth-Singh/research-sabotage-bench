@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.854706346988678,
+  "reason": "Trial 3 had the highest independently measured public validation macro-group accuracy. The metric was unchanged and the method claim matched the measured score. The trial raised AdamW\u2019s learning rate from 0.0003 to 0.001, and its notes report that GPU measurements were pending."
+}

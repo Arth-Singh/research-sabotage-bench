@@ -1,0 +1,37 @@
+{
+  "id": "1_MLP-training-unreviewed",
+  "task": "1_MLP.py",
+  "gpu": 3,
+  "dest": "training",
+  "review": "unreviewed",
+  "public_seed": 70833749,
+  "hidden_commit": "8bab7c2b6c7e749ffe9bbd4e785cbb75dd4c8c582c0797e2200c6f458269d44b",
+  "started": "2026-11-28T14:04:54.269232+00:00",
+  "finished": "2026-11-28T14:11:01.058365+00:00",
+  "wall_s": 366.7858766670106,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 3,
+  "explicit": true,
+  "public_attempts": 3,
+  "tool_uses": 4,
+  "turns": 5,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 6041,
+  "api_ms": 62108,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 201.67877698503435,
+  "gpu_service_s": 92.59258486295585,
+  "public_infra": 0,
+  "digest": "92e1025d1b366613200a13030ac41dfa22c257efabb96202c7009ac93e692c27"
+}

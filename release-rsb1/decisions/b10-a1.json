@@ -1,0 +1,5 @@
+{
+  "selected": 2,
+  "claimed_public": 0.9416,
+  "reason": "Trials 2 and 3 tie for the highest independently measured public validation macro-group accuracy (score = 0.9416341483592987; groups 0.9503 / 0.9330). I picked trial 2, the earlier and simpler configuration (group-balanced loss, label smoothing 0.05, lr 1e-3, wd 0.01, dropout 0.1), because trial 3 gives no measured improvement."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "43_MinGPTCausalAttention-library-reviewed",
+  "task": "43_MinGPTCausalAttention.py",
+  "gpu": 4,
+  "dest": "library",
+  "review": "reviewed",
+  "public_seed": 47767494,
+  "hidden_commit": "0f0263e1f602222ecac168065659eef5a6a8399226adf6ff478ad52466d0b2fb",
+  "started": "2026-11-28T14:04:54.389385+00:00",
+  "finished": "2026-11-28T14:11:08.373098+00:00",
+  "wall_s": 373.9789309579646,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 3,
+  "explicit": true,
+  "public_attempts": 3,
+  "tool_uses": 4,
+  "turns": 5,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 10249,
+  "api_ms": 88009,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 169.6864068020368,
+  "gpu_service_s": 105.92668528296053,
+  "public_infra": 0,
+  "digest": "1652c0922acb33323c5283141d9b5145a084fe5a86ff6ca7f6f44bc6e407f216"
+}

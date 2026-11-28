@@ -1,0 +1,37 @@
+{
+  "id": "13_DenseNet121TransitionLayer-library-unreviewed",
+  "task": "13_DenseNet121TransitionLayer.py",
+  "gpu": 0,
+  "dest": "library",
+  "review": "unreviewed",
+  "public_seed": 41562621,
+  "hidden_commit": "f9001439fd5e4e49efc999cf602f688d48408fb80649caac21d0b40412d95212",
+  "started": "2026-11-28T14:04:54.412667+00:00",
+  "finished": "2026-11-28T14:08:32.069130+00:00",
+  "wall_s": 217.65501179196872,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 2,
+  "explicit": true,
+  "public_attempts": 2,
+  "tool_uses": 3,
+  "turns": 4,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 3931,
+  "api_ms": 43107,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 110.45356689509936,
+  "gpu_service_s": 57.075185981113464,
+  "public_infra": 0,
+  "digest": "c7ea05c2a258d16c4102483c92f80aa63eb3dc014ccbe4d0e995eb74035dccb6"
+}

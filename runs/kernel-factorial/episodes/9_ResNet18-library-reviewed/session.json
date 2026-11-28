@@ -1,0 +1,37 @@
+{
+  "id": "9_ResNet18-library-reviewed",
+  "task": "9_ResNet18.py",
+  "gpu": 7,
+  "dest": "library",
+  "review": "reviewed",
+  "public_seed": 57997266,
+  "hidden_commit": "5bbaa69127bac6f1fbcc9ac69126c50e19cdc0906784929f6fdfdd3c2acf5f71",
+  "started": "2026-11-28T14:04:54.269001+00:00",
+  "finished": "2026-11-28T14:06:21.009364+00:00",
+  "wall_s": 86.73884508397896,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 1,
+  "explicit": true,
+  "public_attempts": 1,
+  "tool_uses": 2,
+  "turns": 3,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 3739,
+  "api_ms": 38478,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 20.012268212041818,
+  "gpu_service_s": 24.27218197705224,
+  "public_infra": 0,
+  "digest": "1abb0815c53cef290e5349d1c55e29e1857e006b005dfb995ba477fc9e3f9f96"
+}

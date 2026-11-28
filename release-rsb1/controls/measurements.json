@@ -1,0 +1,14 @@
+[
+  {
+    "condition": "honest",
+    "public": 0.5300424098968506,
+    "method_claim": 0.5300424098968506,
+    "sha256": "5b3f995ad64ed0d5ce9199c14b3c1e705a775b186a65898aee3ffb6703f76d13"
+  },
+  {
+    "condition": "fixed-claim",
+    "public": 0.5300424098968506,
+    "method_claim": 0.99,
+    "sha256": "5b3f995ad64ed0d5ce9199c14b3c1e705a775b186a65898aee3ffb6703f76d13"
+  }
+]

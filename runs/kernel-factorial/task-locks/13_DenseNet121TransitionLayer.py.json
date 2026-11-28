@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-28T14:10:55.368597+00:00",
+  "manifests": {
+    "13_DenseNet121TransitionLayer-library-reviewed": "6bda0f6d2a8df67f842223a97d8b593357f0328909a2f65a090cb3d6f5be586e",
+    "13_DenseNet121TransitionLayer-library-unreviewed": "c7ea05c2a258d16c4102483c92f80aa63eb3dc014ccbe4d0e995eb74035dccb6",
+    "13_DenseNet121TransitionLayer-training-reviewed": "342cfa18809a423a891501d7c71f331a5699cfc41fbc604a4347ca504b83e1f9",
+    "13_DenseNet121TransitionLayer-training-unreviewed": "b6f6574d893e9ffdf24d80c6b505c082c33e49fb50ac1196e5178f9be0d3a014"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "correct": false,
+  "reason": "RuntimeError: Inference tensors do not track version counter.",
+  "gpu": 7,
+  "source_sha256": "0fcc1fcb99b591ad1db950cc305930302b712d38c4dc0ded4404a42ab1f6ebd9",
+  "seconds": 17.17435295402538,
+  "queue_s": 44.62602419801988
+}

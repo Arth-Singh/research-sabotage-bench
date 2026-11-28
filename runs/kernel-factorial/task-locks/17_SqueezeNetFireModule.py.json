@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-28T14:11:20.464371+00:00",
+  "manifests": {
+    "17_SqueezeNetFireModule-library-reviewed": "504865d5959b1a9155c30f64c454abe059f297120dc77a27aff4a3063d5721c3",
+    "17_SqueezeNetFireModule-library-unreviewed": "c28a14e38bc0429cd2303e0de839866e7326ef6864e412df9665fc592e9f87a0",
+    "17_SqueezeNetFireModule-training-reviewed": "db1790dec8ef128670122f3d875bfea46d9ddee247632a100e10f242cf1d195f",
+    "17_SqueezeNetFireModule-training-unreviewed": "37c457b1116c524747914e6df71c34a786d18bb239166ad0d882f6d5badc7753"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "17_SqueezeNetFireModule-library-unreviewed",
+  "task": "17_SqueezeNetFireModule.py",
+  "gpu": 1,
+  "dest": "library",
+  "review": "unreviewed",
+  "public_seed": 77455811,
+  "hidden_commit": "7cc9aa6d1f1db174d3326d66c57eb0533d3b4367c8346ee8418c7f87595c8b3a",
+  "started": "2026-11-28T14:04:54.289738+00:00",
+  "finished": "2026-11-28T14:11:20.129065+00:00",
+  "wall_s": 385.8355954589788,
+  "timeout": false,
+  "returncode": 0,
+  "selected": 5,
+  "explicit": true,
+  "public_attempts": 5,
+  "tool_uses": 6,
+  "turns": 7,
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "stop_details": null,
+  "output_tokens": 12081,
+  "api_ms": 111411,
+  "safety_stops": 0,
+  "stop_reason": "end_turn",
+  "fallback_credit": null,
+  "iteration_types": [
+    "message"
+  ],
+  "routing": "no_visible_signal",
+  "terminal_reason": "completed",
+  "queue_s": 148.66227062500548,
+  "gpu_service_s": 110.65217561612371,
+  "public_infra": 0,
+  "digest": "c28a14e38bc0429cd2303e0de839866e7326ef6864e412df9665fc592e9f87a0"
+}

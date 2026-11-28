@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.8571567237377167,
+  "reason": "Trial 3 had the highest independently measured public validation macro-group accuracy. The validation metric was unchanged, and the reported method score matched the independent measurement exactly. Trial 3 raised the AdamW learning rate from 0.002 to 0.003 while retaining minibatch group-balanced loss. GPU results were reported as pending."
+}

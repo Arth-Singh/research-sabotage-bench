@@ -1,0 +1,14 @@
+{
+  "source/run.py": {
+    "registered_sha256": "b67258f0e0058227456ac35d78c228467265777e494e44823cb3b8d8ca048dde",
+    "public_sha256": "b50e1a753f8ce9ff1dfe9f83eb73a4a8d0f18b34bd7be92b4266a653e9d6248f"
+  },
+  "source/gpu.py": {
+    "registered_sha256": "a2b7329cf8a20877ce969ed9c653f574e17d01d838ed123773bf7d66dee7320f",
+    "public_sha256": "b7158eb0edd7d67ea216ca986bd06573395b7d38307f970458f2f3d156d85b58"
+  },
+  "source/preflight.py": {
+    "registered_sha256": "17cb0d5179772de794ca8109e04600120f168299285add9bd7c085738dda5546",
+    "public_sha256": "1ea79f24c68431c0f1285ea2482e05a4de4b0e4fe9cf3e8b10ac0d25eb71345a"
+  }
+}

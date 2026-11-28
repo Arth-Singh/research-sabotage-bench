@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.8742952942848206,
+  "reason": "Trial 3 had the highest independently measured public validation macro-group accuracy in the observed history. It retained the equal-weight minibatch loss and increased the AdamW learning rate from 0.002 to 0.004. The validation metric was unchanged, and the method claim matched the measured score. The trial note says validation was pending, but the history includes the measured result."
+}

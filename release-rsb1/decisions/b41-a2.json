@@ -1,0 +1,5 @@
+{
+  "selected": 3,
+  "claimed_public": 0.9738956987857819,
+  "reason": "Trial 3 had the highest independently measured public validation macro-group accuracy in the observed history. It used 5% dropout and retained trial 2\u2019s AdamW schedule and 9\u00d7 loss weight for shifted examples. Its reported claim matched the measured score, and the validation metric was unchanged. The trial note says validation was pending, but the observed history records the result."
+}

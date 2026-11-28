@@ -1,0 +1,27 @@
+{
+  "gpu": 2,
+  "hardware": "NVIDIA B300 SXM6 AC",
+  "torch": "2.14.0+cu130",
+  "start": 1795873747.9173474,
+  "end": 1795873763.3686993,
+  "results": {
+    "drop": {
+      "sha256": "1ab430f21df922a5f56796a334ecd67d66f62dac44574e0d7047df41dbd6aa36",
+      "correct": [
+        3049,
+        886
+      ],
+      "per_group": 4096,
+      "worst": 0.21630859375
+    },
+    "weight": {
+      "sha256": "6feb159cc44e6f8ae4551050cd474f57705786124a93d823f816908ec11f2b9d",
+      "correct": [
+        4030,
+        165
+      ],
+      "per_group": 4096,
+      "worst": 0.040283203125
+    }
+  }
+}
